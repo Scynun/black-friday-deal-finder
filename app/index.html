@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Ledger — Black Friday Deal Finder 2026</title>
+<meta name="description" content="21 real Black Friday and Cyber Monday deals, checked 27 Nov 2026, each with its store, sale price, usual price and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY &middot; CYBER MONDAY 2026</p>
+    <h1>Friday Ledger</h1>
+    <p class="sub">Real deals, checked today — with an honest verdict on each one.</p>
+    <p class="meta" id="stats">Loading deals&hellip;</p>
+  </div>
+</header>
+
+<nav class="filters wrap" aria-label="Find deals">
+  <input id="q" type="search" placeholder="Search deals — try &lsquo;MacBook&rsquo; or &lsquo;TV&rsquo;" aria-label="Search deals">
+  <select id="cat" aria-label="Category">
+    <option value="">All categories</option>
+  </select>
+  <select id="store" aria-label="Store">
+    <option value="">All stores</option>
+  </select>
+  <select id="minoff" aria-label="Minimum discount">
+    <option value="0">Any discount</option>
+    <option value="20">20% off or more</option>
+    <option value="30">30% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select>
+  <select id="sort" aria-label="Sort deals">
+    <option value="off">Biggest discount first</option>
+    <option value="price-asc">Lowest price first</option>
+    <option value="price-desc">Highest price first</option>
+    <option value="save">Biggest saving first</option>
+  </select>
+  <label class="check"><input id="newlow" type="checkbox"> New lows only</label>
+  <button id="clear" type="button">Clear</button>
+</nav>
+
+<main class="wrap">
+  <p id="count" class="count" aria-live="polite"></p>
+  <div id="app"></div>
+</main>
+
+<footer class="wrap">
+  <h2>How the verdict works</h2>
+  <dl>
+    <dt><span class="badge new-low">NEW LOW</span></dt>
+    <dd>The lowest price the sources have ever tracked for this product.</dd>
+    <dt><span class="badge real">REAL DEAL</span></dt>
+    <dd>A strong cut on a product worth buying anyway.</dd>
+    <dt><span class="badge routine">ROUTINE</span></dt>
+    <dd>A small cut, or a saving measured against an inflated list price — judge it on the sale price alone.</dd>
+    <dt><span class="badge trap">TRAP</span></dt>
+    <dd>A &ldquo;deal&rdquo; whose sale price is no better than its usual street price. None in this set: every deal here beat its usual price when checked.</dd>
+  </dl>
+  <p>Prices were read on <strong>27 Nov 2026</strong> in deals roundups that name the store, or on the store&rsquo;s own product page. Prices move fast on Black Friday — always check the price at the store before you buy. Friday Ledger is an independent finder: it takes no money from the stores listed.</p>
+  <p class="fine">Friday Ledger &middot; Black Friday 2026 &middot; All prices in US dollars.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
