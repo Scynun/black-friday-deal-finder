@@ -23,8 +23,8 @@ window.DEALS = [
     sale: 999, was: 1299,
     url: "https://www.amazon.com/Apple-2026-MacBook-13-inch-Laptop/dp/B0GR1JTFP8/",
     source: "TechSpot best-deals roundup + 9to5Toys Amazon Day 6, 27 Nov 2026",
-    signal: "new-low",
-    evidence: "Lowest price yet for the 16GB/512GB model: $300 under list at Amazon, and the same $999 at Best Buy."
+    signal: "real",
+    evidence: "$300 under list at Amazon, and the same $999 at Best Buy. A third-party listing briefly hit $989.10 on 23 Nov, so this is a strong cut, not the lowest ever."
   },
   {
     id: "macbook-neo",
@@ -36,7 +36,7 @@ window.DEALS = [
     url: "https://www.amazon.com/Apple-2026-MacBook-13-inch-Laptop/dp/B0GR6FHGXX/",
     source: "TechSpot best-deals roundup + 9to5Toys, 27 Nov 2026",
     signal: "real",
-    evidence: "A solid $100 cut on Apple's budget MacBook; the same $599 at Best Buy and Target."
+    evidence: "A solid $100 cut on Apple's budget MacBook; Best Buy matches the $599 (Target lists it at $649.99)."
   },
   {
     id: "dell-xps13",
@@ -71,8 +71,8 @@ window.DEALS = [
     sale: 228, was: 398,
     url: "https://www.walmart.com/search?q=Hisense%2065H5R1%20Roku%20TV",
     source: "Benzinga via TradingView + Digital Citizen, 27 Nov 2026",
-    signal: "new-low",
-    evidence: "Cheapest 65-inch set in Walmart's event: $170 under Walmart's own was-price, and $20 under its first-event low."
+    signal: "real",
+    evidence: "Cheapest 65-inch set in Walmart's event: $170 under Walmart's own was-price, live since 22 Nov."
   },
   {
     id: "tcl-55",
@@ -83,8 +83,8 @@ window.DEALS = [
     sale: 168, was: 198,
     url: "https://www.walmart.com/search?q=TCL%2055%20Roku%20TV%2055S41CR",
     source: "BuyVia Walmart Event 2 roundup + WalmartDesk, 27 Nov 2026",
-    signal: "new-low",
-    evidence: "Cheapest 55-inch set in Walmart's event. The same class cost $248 on 14 Nov, so $168 is a fresh low."
+    signal: "real",
+    evidence: "Cheapest 55-inch set in Walmart's event. The same class cost $248 on 14 Nov, so $168 is a strong cut."
   },
   {
     id: "tcl-65",
@@ -108,7 +108,7 @@ window.DEALS = [
     url: "https://www.amazon.com/s?k=LG+C6+65+OLED+TV",
     source: "TechRadar best-deals roundup, 27 Nov 2026",
     signal: "real",
-    evidence: "48% off a 65-inch OLED at its lowest-ever price in TechRadar's roundup. Big ticket, big real cut."
+    evidence: "48% off a 65-inch OLED at its lowest-ever price — but the price has held at $1,399.99 since mid-October, so this is a long-standing low, not a fresh Black Friday drop."
   },
   {
     id: "insignia-55",
@@ -116,11 +116,11 @@ window.DEALS = [
     spec: "55-inch, QLED, 4K, Fire TV",
     category: "TVs",
     store: "Best Buy",
-    sale: 169.99, was: 399.99,
+    sale: 199.99, was: 399.99,
     url: "https://www.bestbuy.com/site/searchpage.jsp?st=Insignia+55+QF+QLED+TV",
     source: "9to5Toys Best Buy main-event roundup, 27 Nov 2026",
     signal: "routine",
-    evidence: "Cheap for a 55-inch QLED, but the $230 saving is measured against Insignia's own list price. Judge it on $170 for a budget panel, not on the headline saving."
+    evidence: "$199.99 online at Best Buy — $200 under its list price. (In-store only on 27 Nov it was $169.99.) Judge it on the $200 price, not the headline saving."
   },
   {
     id: "airpods-pro3",
@@ -156,7 +156,7 @@ window.DEALS = [
     url: "https://www.walmart.com/search?q=Beats%20Studio%20Pro%20headphones",
     source: "Digital Citizen Walmart roundup + Benzinga, 27 Nov 2026",
     signal: "new-low",
-    evidence: "$200 off, and any shopper can buy it at that price — no Walmart+ membership needed."
+    evidence: "$200 off the Matte White and White & Black colors — no Walmart+ membership needed. Other colors are $149.99."
   },
   {
     id: "bose-qc",
